@@ -7,6 +7,10 @@ Essa Wiki é organizada para que as pessoas que desejam utilizar o template ABNT
 - Template ABNTexUTFPR;
 - Sites com informações interessantes de comandos e dicas para LaTeX.
 
-As informações dessa Wiki podem ser atualizadas com frequência ou demorarem bastante, isso depende de tempo e disponibilidade das pessoas envolvidas. De todo modo, espero que possa lhe ajudar nos seus trabalhos com LaTeX.
+As informações dessa Wiki podem ser atualizadas com frequência ou demorarem bastante, isso depende de tempo e disponibilidade das pessoas envolvidas.
+
+É importante ressaltar que o conteúdo neste repositório é gratuito, mas as pessoas envolvidas em sua existência, não assumem ou assumirão qualquer responsabilidade pelo uso do conteúdo aqui disponibilizado.
+
+De todo modo, espero que os dados desse repositório possa lhe ajudar em seus trabalhos com LaTeX.
 
 Abraços o/
