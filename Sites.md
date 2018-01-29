@@ -52,8 +52,8 @@ Editor gratuito para Windows, Linux e Mac OS - [Texmaker](http://www.xm1math.net
 ## Editores Online
 
 ### ShareLateX
-Editor online, gratuito que possibilita compartilhamento de projetos com até 2 pessoas - [ShareLaTeX](https://pt.sharelatex.com/)
+Editor online, gratuito que possibilita compartilhamento de projetos com até 2 pessoas e somente as pessoas cadastradas podem alterar o projeto - [ShareLaTeX](https://pt.sharelatex.com/)
 
 ### OverLeaf
-Editor online, gratuito que não indica limite de número de pessoas com as quais um projeto pode ser compartilhado - [Overleaf](https://www.overleaf.com/)
+Editor online, gratuito que não indica limite de número de pessoas com as quais um projeto pode ser compartilhado, mas com limite de espaço para armazenar projetos e qualquer pessoa com o link pode alterar o projeto - [Overleaf](https://www.overleaf.com/)
 
