@@ -86,10 +86,14 @@ Diferente das listas numeradas, o tipo de listas de tópicos é `itemize`, que d
 \end{itemize}
 ```
 O código acima gera a seguinte lista, também com margem esquerda de 1.7 cm:
-∙ Sorvete;
-∙ Coxinha;
-∙ Pizza;
-∙ Chocolate.
+
+* Sorvete;
+
+* Coxinha;
+
+* Pizza;
+
+* Chocolate.
 
 ### Lista em ordem alfabética
 
@@ -110,9 +114,13 @@ Assim como a lista enumerada, a lista em ordem alfabética é uma lista do tipo 
 ```
 
 O código acima gera a lista:
+
 a) Sorvete;
+
 b) Coxinha;
+
 c) Pizza;
+
 d) Chocolate.
 
 ### Mais exemplos
