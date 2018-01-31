@@ -63,7 +63,7 @@ Seguindo a estrutura geral, o tipo de listas numerada é `enumerate`, que deve s
 \end{enumerate}
 ```
 
-O código acima gera a seguinte lista, com margem esquerda de1.7 cm:
+O código acima gera a seguinte lista, com margem esquerda de 1.7 cm:
 
 1. Sorvete;
 2. Coxinha;
