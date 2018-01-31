@@ -70,9 +70,9 @@ O código acima gera a seguinte lista, com margem esquerda de 1.7 cm:
 3. Pizza;
 4. Chocolate.
 
-### Lista com Bolinhas
+### Lista de Tópicos
 
-Diferente das listas numeradas, o tipo de listas de tópicos é `itemize`, que deve ser indicado nas chaves dos comandos `\begin{ }` e `\end{ }`.
+Diferente das listas numeradas, o tipo de listas de tópicos (ou bullets) é `itemize`, que deve ser indicado nas chaves dos comandos `\begin{ }` e `\end{ }`.
 
 ```
 \begin{itemize}[leftmargin=1.7cm]
