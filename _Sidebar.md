@@ -9,5 +9,7 @@
 
 4. [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)
 
++ [Capítulos e Seções](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns#marcadores-de-cap%C3%ADtulo-e-se%C3%A7%C3%B5es)
+
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
