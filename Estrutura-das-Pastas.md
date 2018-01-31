@@ -1,0 +1,1 @@
+O template ABNTexUTFPR possui x pastas, cujos significados são apresentados a seguir.
