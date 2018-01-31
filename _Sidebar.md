@@ -6,3 +6,5 @@
 + [Estrutura das Pastas](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
 
 3. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
+
+4. [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)
