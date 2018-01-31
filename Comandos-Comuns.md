@@ -72,7 +72,7 @@ O código acima gera a seguinte lista, com margem esquerda de1.7 cm:
 
 ### Lista com Bolinhas
 
-Diferente das listas numeradas, o tipo de listas de tópicos é `itemize`, que deve ser indicado nas chaves dos comandos `begin` e `end`.
+Diferente das listas numeradas, o tipo de listas de tópicos é `itemize`, que deve ser indicado nas chaves dos comandos `\begin{ }` e `\end{ }`.
 
 ```
 \begin{itemize}[leftmargin=1.7cm]
