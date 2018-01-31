@@ -3,6 +3,6 @@
 2. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
 + [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
-+ [Estrutura das Pastas] (https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
++ [Estrutura das Pastas](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
 
 3. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
