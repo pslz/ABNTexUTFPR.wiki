@@ -1,11 +1,9 @@
-## Marcadores de Capítulo e Seções
-
-### Capítulo
+## Capítulo
 `\chapter{Título do Capítulo}` - Para indicar um capítulo.
 
 Com este marcador, é gerado um texto com a seguinte estrutura: **1 Título do Capítulo**, **2 Desenvolvimento** ou **4 Resultados**.
 
-### Seções
+## Seções
 Considerando que o marcador de capítulo é sempre o primeiro indicador (Seção Primária), as seções indicam separadores dentro de um capítulo, que podem então ter diversos níveis.
 
 * `\section{Título da Seção Secundária}` - Para indicar uma seção secundária ou de segundo nível.
