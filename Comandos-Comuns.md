@@ -1,6 +1,6 @@
 A seguir alguns exemplos de comandos recorrentes em projetos LaTeX.
 
-_Os comandos apresentados nessa página também estão presentes no template, como exemplo de sua utilização em um projeto LaTeX._
+_Os comandos apresentados nessa página também estão presentes no template como exemplo de sua utilização em um projeto LaTeX._
 
 ## Marcadores de Capítulo e Seções
 
