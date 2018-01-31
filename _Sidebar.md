@@ -1,11 +1,13 @@
 1. [Home](https://github.com/pslz/ABNTexUTFPR/wiki)
 
-2. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
+2. [Estrutura de Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-de-Projetos-LaTeX)
+
+3. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
 + [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 + [Estrutura das Pastas](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
 
-3. [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)
+4. [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)
 
-4. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
+5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
