@@ -1,11 +1,12 @@
 Boas-vindas ao Wiki do ABNTexUTFPR!
 
 Essa Wiki é organizada para que as pessoas que desejam utilizar o template ABNTexUTFPR tenham acesso à informações básicas sobre:
-- Instalação do LaTeX;
-- Estrutura básica de documentos LaTeX;
-- Comandos recorrentes em documentos LaTeX;
-- Template ABNTexUTFPR;
-- Sites com informações interessantes de comandos e dicas para LaTeX.
+- Template ABNTexUTFPR; [Ver [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)]
+- Instalação do LaTeX; [Ver [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)]
+- Estrutura básica de projetos LaTeX; [Ver [Estrutura de Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-de-Projetos-LaTeX)]
+- Comandos recorrentes em documentos LaTeX; [Ver [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)]
+
+- Sites com informações interessantes de comandos, dicas, editores e instalação LaTeX. [Ver [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)]
 
 As informações dessa Wiki podem ser atualizadas com frequência ou demorarem bastante, isso depende de tempo e disponibilidade das pessoas envolvidas.
 
