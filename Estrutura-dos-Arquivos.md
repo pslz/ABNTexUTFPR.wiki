@@ -11,7 +11,7 @@ A raiz, ou pasta principal, do template possui os seguintes arquivos `.tex`:
 * resumo.tex
 * siglas.tex
 
-A pasta `capitulos, possui os seguintes arquivos `.tex`: 
+A pasta `capitulos` possui os seguintes arquivos `.tex`: 
 * capitulo01.tex
 * capitulo02.tex
 * capitulo03.tex
