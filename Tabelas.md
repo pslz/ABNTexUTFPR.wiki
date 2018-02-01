@@ -112,7 +112,7 @@ O código acima tem o seguinte resultado:
 		\hline 
 		
 		\endfirsthead
-		& 	&	&	& 	&	\null \hfill(conclusão)\\ 
+		& 	&	&	& 	&	\null \hfill(continuação)\\ 
 		
 		\toprule
 		
@@ -136,7 +136,25 @@ O código acima tem o seguinte resultado:
 }
 ```
 
-## Gerador de Tabela Simples
+**Descrição Detalhada dos Comandos**
+
+Diferentemente da tabela simples, a tabela longa não possui os comandos `\begin{tabular}` e `\end{tabular}`. Outra diferença, implementada para atender às normas, é o código do cabeçalho que deve ser repetido nas páginas em que o conteúdo da tabela for exibido.
+
+* `\renewcommand*{\arraystretch}{1.5}` - Esse comando foi incluído para que existisse um espaço de 1.5 entre as linhas da tabela, propiciando melhor leitura do seu conteúdo.
+
+* `{\footnotesize}` - Esse bloco foi utilizado para atender à norma de que o tamanho da fonte do texto da tabela deve ser menor do que o conteúdo do corpo do texto.
+
+* `\begin{longtable}{ M{.10\textwidth}  M{.15\textwidth}  M{.16\textwidth}  M{.15\textwidth}  M{.16\textwidth}  M{.12\textwidth} }` - Outra diferença em relação à tabela simples, é que nesse exemplo foi utilizada uma marcação específica para a largura das colunas. Isso foi realizado pois nessa tabela em específico, o texto do conteúdo da tabela possui várias linhas, e caso fosse utilizado um marcador sem especificação de largura, o conteúdo da tabela extrapolaria a largura da página.
+
+* `\endfirsthead` - O comando `\endfirsthead` indica o final do cabeçalho da tabela na primeira página em que ela é exibida.
+
+* `\endhead` - Entre o comando `\endfirsthead` e `\endhead` foi contruido o cabeçalho que será exibido nas páginas seguintes à primeira, nas quais a tabela continua exibindo seu conteúdo. Esse código foi criado pois a norma diz que o cabeçalho da tabela deve ser exibido em todas as páginas em que seu conteúdo é exibido e a partir da segunda página é necessário indicar que aquela página é continuação da tabela. Essa observação da norma é atendida pelo código `& 	&	&	& 	&	\null \hfill(continuação)\\ `.
+
+
+### Exemplo de resultado de tabela longa
+![Exemplo de Tabela Longa](https://i.imgur.com/BKbXIYn.png)
+
+## Gerador de Tabelas
 
 O site Tables Generator pode ser utilizado para auxiliar a criação de tabelas, uma vez que possui um ambiente que demonstra a tabela em sua versão final, não somente o código do LaTeX. Entretanto, esse site não propicia algumas especificações exigidas pela norma, como as linhas no cabeçalho e não gera um código específico para tabelas longas. Mas pode ser utilizado para gerar o corpo da tabela.
 
