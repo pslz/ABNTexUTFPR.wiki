@@ -2,6 +2,39 @@ As referências de um projeto são armazenadas no arquivo `.bib`.
 
 Os elementos desse arquivo possuem diversas propriedades e auxiliam a indicar o tipo de obra, autoria, editora, ano de publicação, entre outras informações. A seguir são apresentados alguns exemplos de tipos de obras em um documento `.bib` e como é possível preencher os dados dessas obras.
 
+## Estrutura básica
+```
+@TIPO{IDENTIFICADOR_ÚNICO,
+    author =       {Nome do Autor},
+    title =        {Título da Obra},
+    year =         {ANO}
+}
+```
+* `@TIPO` - Esse comando indica o tipo de obra que será inserida no arquivo `.bib`. As principais categorias são:
+    * article 	- Artigo
+    * book 	- Livro
+    * booklet 	- Livreto
+    * inbook 	- Capítulo de Livro
+    * incollection 	- Obra de Coleção
+    * inproceedings  	- Artigo de Conferência/Anais
+    * manual 	- Manual
+    * mastersthesis  	- Dissertação 
+    * phdthesis 	- Tese
+    * misc 	- Diverso ou não identificado. Pode ser usado para site e/ou imagens
+    * proceedings 	- Anais como um todo
+    * tech report 	- Relatório Técnico
+    * unpublished  	- Obra não publicada
+
+* `IDENTIFICADOR_ÚNICO` - Esse identificador não pode ser repetido ao longo do arquivo `.bib` e ele é utilizado no arquivo `.tex` para referenciar a obra por meio de comandos como o `\cite{IDENTIFICADOR_ÚNICO}`. Dica: para facilitar o uso e identificação das obras, você pode montar um identificador com as seguintes informações Nomes das pessoas que escreveram e Ano da obra. Desse modo, seriam exemplos de identificadores `Cupani2016`, `LakatosMarconi2003` e `Gil2010`. Mas monte esses identificadores de modo que fique mais confortável pra você˜! ;-) 
+
+* `author` - O marcador de autoria recebe os valores dentro das chaves `{ }`. Para atender as normas da ABNT o cadastro de autoria é realizado informando o sobrenome, vírgula, e o nome. 
+
+    * Assim um exemplo de identificação de autoria seria `author = {Cupani, Alberto}`. 
+ 
+    * Para obras escritas por diversas pessoas usa-se o termo `AND` para cada pessoa extra. Um exemplo seria: `author= {Lakatos, Eva Maria AND Marconi, Marina de Andrade}`. 
+
+    * Para obras cuja autoria é uma entidade, empresa ou organização, usa-se o comando `organization` no lugar de `author`. Assim temos como exemplo: `organization = {Universidade Tecnol\'ogica Federal do Paran\'a}`.
+
 ### Livro
 ```
 @Book{Livro1990,
