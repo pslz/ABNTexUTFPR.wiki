@@ -10,3 +10,5 @@ _Os comandos apresentados nessa página também estão presentes no template com
 
 * [Notas de Rodapé](https://github.com/pslz/ABNTexUTFPR/wiki/Notas-de-Rodap%C3%A9)
 
+* [Figuras](https://github.com/pslz/ABNTexUTFPR/wiki/Figuras)
+
