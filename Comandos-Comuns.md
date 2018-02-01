@@ -2,7 +2,7 @@ A seguir alguns exemplos de comandos recorrentes em projetos LaTeX.
 
 _Os comandos apresentados nessa página também estão presentes no template como exemplo de sua utilização em um projeto LaTeX._
 
-* [Marcadores de Capítulos e Seções](https://github.com/pslz/ABNTexUTFPR/wiki/Cap%C3%ADtulos-e-Se%C3%A7%C3%B5es)
+* [Capítulos e Seções](https://github.com/pslz/ABNTexUTFPR/wiki/Cap%C3%ADtulos-e-Se%C3%A7%C3%B5es)
 
 * [Estilo de Texto](https://github.com/pslz/ABNTexUTFPR/wiki/Estilo-de-Texto)
 
