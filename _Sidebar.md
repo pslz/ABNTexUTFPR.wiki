@@ -1,6 +1,6 @@
 1. [Home](https://github.com/pslz/ABNTexUTFPR/wiki)
 
-2. [Estrutura de Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-de-Projetos-LaTeX)
+2. [Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX)
 
 3. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
