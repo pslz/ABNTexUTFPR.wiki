@@ -1,1 +1,0 @@
-A seguir um resumo das principais características e propriedades de projetos LaTeX.
