@@ -17,8 +17,7 @@
 
 *  `\caption{Texto de Título ou Legenda}` - O Texto de Título, no template ABNTexUTFPR, é localizado na parte superior da imagem, precedido do termo **Figura** mais o número da ordem sequencial de imagens presentes no texto, por exemplo, **Figura 1 - Sorvete**.
 
-* `\includegraphics[Características, normalmente de Tamanho]{Nome do arquivo da imagem}` - As características do comando `\includegraphics` normalmente são utilizadas para indicar o tamanho da imagem no texto. No exemplo a seguir, a imagem ocupa 70% da largura da página, por meio do comando `[width=0.7\textwidth]`.
-
+* `\includegraphics[Características, normalmente de Tamanho]{Nome do arquivo da imagem}` - As características do comando `\includegraphics` normalmente são utilizadas para indicar o tamanho da imagem no texto. No exemplo a seguir, a imagem ocupa 70% da largura da página, por meio do comando `[width=0.7\textwidth]`. 
 O nome do arquivo da imagem indica o nome do arquivo na pasta original. No exemplo a seguir, esse nome é `sorvete.jpg`.
 
 * `\fonte{Referência da Fonte ou Autoria da Imagem}` - O comando `\fonte{ }` é utilizado nesse template para indicar a origem da imagem. O resultado é o texto **Fonte - Referência indicada**. Este comando aceita indicações de referências com os comandos de citação, como por exemplo, `\citeonline{Referencia}` (utilizado no exemplo a seguir) ou pode ser indicado "Autoria Própria".
