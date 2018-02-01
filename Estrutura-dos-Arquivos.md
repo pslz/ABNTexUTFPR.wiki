@@ -35,7 +35,7 @@ O arquivo `base.tex` é aquele que centraliza todas as informações sobre a pes
 
 **É importante ressaltar que essa estrutura não é rigorosa nem definitiva, mas sim uma sugestão de estrutura de arquivos e pastas para um projeto de TCC, Dissertação ou Tese. A pessoa que for utilizar o template, pode realizar alterações da maneira que desejar.**
 
-### O arquivo base.tex
+## O arquivo base.tex
 
 
 
