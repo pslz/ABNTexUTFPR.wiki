@@ -29,11 +29,43 @@ Os elementos desse arquivo possuem diversas propriedades e auxiliam a indicar o 
 
 * `author` - O marcador de autoria recebe os valores dentro das chaves `{ }`. Para atender as normas da ABNT o cadastro de autoria é realizado informando o sobrenome, vírgula, e o nome. 
 
-    * Assim um exemplo de identificação de autoria seria `author = {Cupani, Alberto}`. 
+    * Exemplo de código de obra de autoria única: `author = {Cupani, Alberto}`. 
  
     * Para obras escritas por diversas pessoas usa-se o termo `AND` para cada pessoa extra. Um exemplo seria: `author= {Lakatos, Eva Maria AND Marconi, Marina de Andrade}`. 
 
     * Para obras cuja autoria é uma entidade, empresa ou organização, usa-se o comando `organization` no lugar de `author`. Assim temos como exemplo: `organization = {Universidade Tecnol\'ogica Federal do Paran\'a}`.
+
+* `title` - O comando `title` armazena o título da obra.
+
+* `year` - O comando `year` armazena o ano da obra em valores arábicos.
+
+Outras propriedades de cada tipo de obra podem ser identificadas nos exemplos abaixo ou nos links no final dessa página.
+
+## Importante
+
+É importante destacar que a acentuação de termos no documento `.bib` deve ser feita utilizando códigos específicos para cada tipo de acento. Isso é necessário para que as referências sejam exibidas com a capitalização correta ao longo do texto.
+
+Exemplos de acentuação estão presentes a seguir, mas abaixo segue o código básico de cada tipo de acento
+
+```
+\’a - á
+\'a - à
+\~a - ã
+\^a - â
+\'e - é
+\^e - ê
+\’{\i} - í
+\’I - Í
+\’o - ó
+\~o - õ
+\^o - ô
+\’u - ú
+\"u - ü
+\c{c} - ç
+\c{C} - Ç 
+```
+
+## Exemplos
 
 ### Livro
 ```
@@ -154,3 +186,11 @@ Os elementos desse arquivo possuem diversas propriedades e auxiliam a indicar o 
 	urlaccessdate = {04 dez. 2017}
 }
 ```
+
+## Mais exemplos e Informações
+
+[Exemplos de Cada tipo de Obra](https://verbosus.com/bibtex-style-examples.html)
+
+[Explicação Geral - Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
+
+[Explicação Geral - Sharelatex](https://pt.sharelatex.com/learn/Bibliography_management_with_bibtex)
