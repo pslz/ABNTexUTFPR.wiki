@@ -20,5 +20,7 @@
 
    + [Figuras](https://github.com/pslz/ABNTexUTFPR/wiki/Figuras)
 
+   + [Citações](https://github.com/pslz/ABNTexUTFPR/wiki/Cita%C3%A7%C3%A3o)
+
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
