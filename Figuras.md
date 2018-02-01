@@ -21,7 +21,7 @@
 
 O nome do arquivo da imagem indica o nome do arquivo na pasta original. No exemplo a seguir, esse nome é `sorvete.jpg`.
 
-* `\fonte{Referência da Fonte ou Autoria da Imagem}` - O comando `\fonte{ }` é utilizado nesse template para indicar a origem da imagem. O resultado é o texto **Fonte - Referência indicada**. Este comando aceita indicações de referências com o comando `\cite{Referencia}` (como no exemplo a seguir) ou pode ser indicado "Autoria Própria".
+* `\fonte{Referência da Fonte ou Autoria da Imagem}` - O comando `\fonte{ }` é utilizado nesse template para indicar a origem da imagem. O resultado é o texto **Fonte - Referência indicada**. Este comando aceita indicações de referências com os comandos de citação, como por exemplo, `\citeonline{Referencia}` (utilizado no exemplo a seguir) ou pode ser indicado "Autoria Própria".
 
 * `\label{Texto para Referenciar a Imagem no Corpo do Texto}` - O comando `label{ }` é utilizado para que a figura possa ser referenciada em outras partes do texto, como por exemplo na frase `De acordo com a figura \ref{texto do label}...`, que resulta em "De acordo com a figura 1" (sendo 1 o número sequencial da figura referenciada).
 
