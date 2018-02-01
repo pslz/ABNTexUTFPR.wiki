@@ -1,6 +1,6 @@
 ## Arquivos Gerais
 
-O template possui os seguintes arquivos `.tex`:
+A raiz, ou pasta principal, do template possui os seguintes arquivos `.tex`:
 
 * abstract.tex
 * agradecimentos.tex
@@ -10,11 +10,13 @@ O template possui os seguintes arquivos `.tex`:
 * epigrafe.tex
 * resumo.tex
 * siglas.tex
-* capitulos/capitulo01.tex
-* capitulos/capitulo02.tex
-* capitulos/capitulo03.tex
 
-Os seguintes arquivos `.sty`: 
+A pasta `capitulos, possui os seguintes arquivos `.tex`: 
+* capitulo01.tex
+* capitulo02.tex
+* capitulo03.tex
+
+A raiz do template possui ainda os seguintes arquivos `.sty`: 
 
 * dados_trabalho.sty
 * info_code.sty
