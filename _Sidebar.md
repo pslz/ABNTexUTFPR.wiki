@@ -12,6 +12,8 @@
 
    + [Capítulos e Seções](https://github.com/pslz/ABNTexUTFPR/wiki/Cap%C3%ADtulos-e-Se%C3%A7%C3%B5es)
 
+   + [Estilo de Texto](https://github.com/pslz/ABNTexUTFPR/wiki/Estilo-de-Texto)
+
    + [Listas](https://github.com/pslz/ABNTexUTFPR/wiki/Listas)
 
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
