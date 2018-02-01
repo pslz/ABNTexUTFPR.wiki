@@ -1,0 +1,19 @@
+## Comentários
+
+Para fazer um comentário em um arquivo .tex é utilizado o símbolo de `%` antes do texto. Desse modo, todo o texto que for digitado após esse sinal será visível no editor do projeto, mas não será exibido no PDF gerado. Esse tipo de comando é interessante para criar comentários e lembretes do conteúdo do projeto
+
+### Exemplo
+
+`% Esse é um comentário que não será exibido no PDF`
+
+O código acima, colado em qualquer parte de um documento .tex, não será exibido no PDF gerado.
+
+## Notas
+
+* `\todo{Nota}` - Para inserir notas nas margens do PDF.
+
+![Nota na margem da página](https://i.imgur.com/DX4bbXj.png)
+
+* `\todo[inline]{Texto da Nota}`- Para inserir uma nota que é inserida no corpo do texto mas com uma caixa para identificar que não é parte do corpo do texto.
+
+![Nota longa](https://i.imgur.com/phE2RyI.png)
