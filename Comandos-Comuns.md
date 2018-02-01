@@ -16,5 +16,7 @@ _Os comandos apresentados nessa página também estão presentes no template com
 
 * [Tabelas](https://github.com/pslz/ABNTexUTFPR/wiki/Tabelas)
 
+* [Diversos](https://github.com/pslz/ABNTexUTFPR/wiki/Diversos)
+
 
 
