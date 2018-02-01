@@ -26,7 +26,7 @@ O nome do arquivo da imagem indica o nome do arquivo na pasta original. No exemp
 
 * `\centering` - O comando `\centering` é utilizado para manter texto e imagens centralizados na página.
 
-## Exemplo
+## Exemplo Figura Única
 ```
 \begin{figure}[H]
 	\centering
@@ -40,7 +40,40 @@ O nome do arquivo da imagem indica o nome do arquivo na pasta original. No exemp
 
 O código acima resulta na seguinte representação no PDF:
 
-![Utilização do comando Figure do LaTeX](https://i.imgur.com/rIuLf1j.png)
+![Utilização do comando Figure do LaTeX, com uma única imagem](https://i.imgur.com/rIuLf1j.png)
+
+
+## Exemplo Figuras Lado a Lado
+```
+\begin{figure}[H]
+	\centering
+	\begin{minipage}[t]{0.45\linewidth}
+		\centering
+		\caption{Video Game}
+		\includegraphics[width=\linewidth]{videoGame.jpg}
+		\label{fig:videogame}
+		\fonte{\citeonline{VideoGame2017}}
+	\end{minipage}
+	\hspace{0.2cm}
+	\begin{minipage}[t]{0.45\linewidth}
+		\centering
+		\caption{Coxinha}
+		\includegraphics[width=0.8\linewidth]{coxinha.jpg}
+		\label{fig:coxinha}
+		\fonte{\citeonline{Coxinha2017}}
+	\end{minipage}
+\end{figure}
+```
+
+Dois novos elementos aparecem nesse exemplo, `minipage` e `hspace`.
+
+* `\begin{minipage}[t]{0.45\linewidth}` e `\end{minipage}` - O comando `minipage` é utilizado para indicar um bloco que pode conter diversos elementos e ser posicionado livremente no documento. 
+
+* `\hspace{0.2cm}` - O comando `hspace{ }` é utilizado para criar um espaçamento horizontal entre elementos. No código acima, é criado um espaço de 0.2cm entre as duas imagens.
+
+O código acima resulta na seguinte representação no PDF:
+
+![Utilização do comando Figure do LaTeX, com imagens lado a lado](https://i.imgur.com/9kekkjD.png)
 
 ## Mais exemplos e informações
 
@@ -49,4 +82,8 @@ O código acima resulta na seguinte representação no PDF:
 * [Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions)
 
 * [Sharelatex](https://pt.sharelatex.com/learn/Inserting_Images)
+
+* [Sobre Minipage 1](http://www.alessandroduarte.com.br/?page_id=602)
+
+* [Sobre Minipage 2](https://aprendolatex.wordpress.com/category/minipage/)
 
