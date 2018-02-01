@@ -12,6 +12,8 @@
 
    + [Capítulos e Seções](https://github.com/pslz/ABNTexUTFPR/wiki/Cap%C3%ADtulos-e-Se%C3%A7%C3%B5es)
 
+   + [Citações](https://github.com/pslz/ABNTexUTFPR/wiki/Cita%C3%A7%C3%B5es)
+
    + [Estilos de Texto](https://github.com/pslz/ABNTexUTFPR/wiki/Estilos-de-Texto)
 
    + [Listas](https://github.com/pslz/ABNTexUTFPR/wiki/Listas)
@@ -20,7 +22,8 @@
 
    + [Figuras](https://github.com/pslz/ABNTexUTFPR/wiki/Figuras)
 
-   + [Citações](https://github.com/pslz/ABNTexUTFPR/wiki/Cita%C3%A7%C3%B5es)
+   + [Tabelas](https://github.com/pslz/ABNTexUTFPR/wiki/Tabelas)
+
 
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
