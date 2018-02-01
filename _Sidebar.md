@@ -18,5 +18,7 @@
 
    + [Notas de Rodapé](https://github.com/pslz/ABNTexUTFPR/wiki/Notas-de-Rodap%C3%A9)
 
+   + [Figuras](https://github.com/pslz/ABNTexUTFPR/wiki/Figuras)
+
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
