@@ -4,7 +4,9 @@
 
    + [O que é LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX#o-que-%C3%A9-latex)
 
-   + [Estrutura de Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX#estrutura-de-projetos-latex)
+   + [Estrutura](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX#estrutura-de-projetos-latex)
+
+   + [Prós e Contras](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX#pr%C3%B3s-e-contras)
 
 3. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
