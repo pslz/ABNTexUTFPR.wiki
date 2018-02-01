@@ -20,6 +20,9 @@ Blog com várias dicas sobre LaTeX - [LaTeX Blogspot](http://latexbr.blogspot.co
 
 Nesse site também é possível encontrar cartões com os principais comandos do LaTeX - [Cartões de Comandos LaTeX](http://latexbr.blogspot.com.br/2012/07/cartao-com-principais-comandos-do-latex.html)
 
+### Apostilas
+
+[Apostila da USP](http://each.uspnet.usp.br/sarajane/wp-content/uploads/2016/10/manual-latex-1.pdf)
 
 ***
 
