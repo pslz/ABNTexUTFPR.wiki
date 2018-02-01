@@ -19,4 +19,9 @@ _Os comandos apresentados nessa página também estão presentes no template com
 * [Diversos](https://github.com/pslz/ABNTexUTFPR/wiki/Diversos)
 
 
+### Mais exemplos
+
+[Lista de Comandos LaTeX do site da UFRJ](http://www.fisica.ufjf.br/vwfme/comandoslatex.html)
+
+
 
