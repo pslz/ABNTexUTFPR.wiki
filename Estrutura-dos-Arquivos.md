@@ -48,6 +48,6 @@ Esse é o arquivo que armazena todas as referências que podem ser utilizadas pe
 **É importante ressaltar que essa estrutura não é rigorosa nem definitiva, mas sim uma sugestão de estrutura de arquivos e pastas para um projeto de TCC, Dissertação ou Tese. A pessoa que for utilizar o template, pode realizar alterações da maneira que desejar.**
 
 
-## Partes Geradas Automaticamente
+## Partes do Projeto Geradas Automaticamente
 
 É possível perceber que na lista de arquivos do template não existem arquivos para Lista de Figuras e Lista de Tabelas. Isso ocorre pois essas listas são geradas automaticamente pelo template original. De modo que apenas a existência desses elementos e a indicação disso no arquivo de configuração, já possibilita que tais listas sejam geradas.
