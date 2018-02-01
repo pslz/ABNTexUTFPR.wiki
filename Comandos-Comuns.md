@@ -12,5 +12,5 @@ _Os comandos apresentados nessa página também estão presentes no template com
 
 * [Figuras](https://github.com/pslz/ABNTexUTFPR/wiki/Figuras)
 
-* [Citações](https://github.com/pslz/ABNTexUTFPR/wiki/Cita%C3%A7%C3%A3o)
+* [Citações](https://github.com/pslz/ABNTexUTFPR/wiki/Cita%C3%A7%C3%B5es)
 
