@@ -18,4 +18,4 @@ As informações dessa Wiki podem ser atualizadas com frequência ou demorarem b
 
 De todo modo, espero que os dados desse repositório possa lhe ajudar em seus trabalhos com LaTeX.
 
-Abraços o/
+ o/
