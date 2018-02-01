@@ -8,3 +8,5 @@ _Os comandos apresentados nessa página também estão presentes no template com
 
 * [Listas](https://github.com/pslz/ABNTexUTFPR/wiki/Listas)
 
+* [Notas de Rodapé](https://github.com/pslz/ABNTexUTFPR/wiki/Notas-de-Rodap%C3%A9)
+
