@@ -30,11 +30,14 @@
 
 * `\begin{tabular}{Identificadores do Tipo de Coluna e a Quantidade de Colunas}` - O comando `\begin{tabular}{ }` é utilizado para indicar a quantidade e as características de linhas e colunas da tabela. Por padrão o LaTeX determina a largura das colunas automaticamente. A especificação dessa propriedade se dá por marcadores
 
-    * l 	- Coluna Justificada à Esquerda
-    * c 	- Coluna Centralizada
-    * r 	- Coluna Justificada à Direita
-    * | 	- Inclusão de Linha Vertical
-    * || 	- Inclusão de Linha Vertical Dupla
+    * l 	      - Coluna Justificada à Esquerda
+    * c 	      - Coluna Centralizada
+    * r 	      - Coluna Justificada à Direita
+    * | 	      - Inclusão de Linha Vertical
+    * || 	      - Inclusão de Linha Vertical Dupla
+    * p{'width'}      - Coluna de parágrafo com texto alinhado verticalmente no topo
+    * m{'width'}      - Coluna de parágrafo com texto alinhado verticalmente no meio
+    * b{'width'}      - Coluna de parágrafo com texto alinhado verticalmente na parte inferior
 
 * `\hline` - A norma indica que o cabeçalho da tabela precisa ser separada por linhas horizontais. Desse modo, o comando `\hline` é utilizado antes e depois da linha que indica o cabeçalho.
 
@@ -127,8 +130,9 @@ O código acima tem o seguinte resultado:
 
 		Linha 10 & Interdum et malesuada fames ac ante ipsum primis in faucibus & Aliquam pharetra, tortor in semper porta &  Sed porttitor neque non lacus laoreet iaculis. & Pellentesque accumsan vulputate pharetra & Aliquam et velit dui \\ \toprule
 		
-		\end{longtable}
-		\fonte{Autoria própria}
+		% não é preciso quebrar a última linha
+	\end{longtable}
+	\fonte{Autoria própria}
 }
 ```
 
