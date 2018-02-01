@@ -50,5 +50,5 @@ Para esse template, foi criada uma pasta `capitulos` na qual esses arquivos pode
 
 Neste bloco, as únicas informações que necessitam alteração são os arquivos do conteúdo do texto, o marcador `\textual` não deve ser modificado.
 
-Os outros arquivos externos, como de Ficha Catalográfica, Folha de Aprovação, Agradecimentos, Epígrafe, Resumos, Lista de Figuras, Lista de Tabelas, Lista de Siglas, Apêndices e Anexos são configurados pelo arquivo `dados_trabalho.sty`, que é tratado com detalhes na página [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Fun%C3%A7%C3%B5es-do-Arquivo-de-Configura%C3%A7%C3%A3o).
+Os outros arquivos externos, como de **Ficha Catalográfica**, **Folha de Aprovação**, **Agradecimentos**, **Epígrafe**, **Resumos**, **Lista de Figuras**, **Lista de Tabelas**, **Lista de Siglas**, **Apêndices** e **Anexos** são configurados pelo arquivo `dados_trabalho.sty`, que é tratado com detalhes na página [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Fun%C3%A7%C3%B5es-do-Arquivo-de-Configura%C3%A7%C3%A3o).
 
