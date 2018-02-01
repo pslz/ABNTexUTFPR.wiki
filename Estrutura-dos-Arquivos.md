@@ -50,4 +50,4 @@ Esse é o arquivo que armazena todas as referências que podem ser utilizadas pe
 
 ## Partes do Projeto Geradas Automaticamente
 
-É possível perceber que na lista de arquivos do template não existem arquivos para Lista de Figuras e Lista de Tabelas. Isso ocorre pois essas listas são geradas automaticamente pelo template original. De modo que apenas a existência desses elementos e a indicação disso no arquivo de configuração, já possibilita que tais listas sejam geradas.
+É possível perceber que na lista de arquivos do template não existem arquivos para **Lista de Figuras** e **Lista de Tabelas**. Isso ocorre pois essas listas são geradas automaticamente pelo template original. De modo que apenas a existência desses elementos e a indicação disso no **arquivo de configuração (`dados_trabalho.sty`)**, já possibilita que tais listas sejam geradas.
