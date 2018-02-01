@@ -94,3 +94,56 @@ O código acima tem o seguinte resultado:
 
 
 ## Tabela Longa
+```
+\renewcommand*{\arraystretch}{1.5}
+{\footnotesize
+	\centering
+	\begin{longtable}{ M{.10\textwidth}  M{.15\textwidth}  M{.16\textwidth}  M{.15\textwidth}  M{.16\textwidth}  M{.12\textwidth} }
+		
+		\caption{Título da Tabela Longa} 
+		\label{tabela:longa}\\
+		\toprule
+		
+		\textbf{Coluna 1} & \textbf{Coluna 2} & \textbf{Coluna 3} & \textbf{Coluna 4} & \textbf{Coluna 5} & \textbf{Coluna 6} \\ 
+		
+		\hline 
+		
+		\endfirsthead
+		& 	&	&	& 	&	\null \hfill(conclusão)\\ 
+		
+		\toprule
+		
+		\textbf{Coluna 1} & \textbf{Coluna 2} & \textbf{Coluna 3} & \textbf{Coluna 4} & \textbf{Coluna 5} & \textbf{Coluna 6} \\
+		
+		\hline
+		
+		\endhead
+		
+		Linha 01 & Lorem ipsum dolor sit amet, consectetur adipiscing elit. & Nulla neque enim, convallis et rutrum id, euismod at purus. &  Quisque finibus placerat sapien ut volutpat.  & Mauris vitae velit a lacus blandit suscipit in at magna. Nulla vel faucibus turpis. Donec in justo condimentum, viverra nibh sed, maximus quam. & Nulla facilisi. \\
+		
+		Linha 02 & Suspendisse massa nisi, sollicitudin eu bibendum at, ultrices ut ante. & Praesent lobortis dolor at ipsum ultrices porta &  Porchetta & Aenean nec congue metus & Vivamus vitae interdum arcu \\
+		
+		% Incluir quantas linhas forem necessárias
+
+		Linha 10 & Interdum et malesuada fames ac ante ipsum primis in faucibus & Aliquam pharetra, tortor in semper porta &  Sed porttitor neque non lacus laoreet iaculis. & Pellentesque accumsan vulputate pharetra & Aliquam et velit dui \\ \toprule
+		
+		\end{longtable}
+		\fonte{Autoria própria}
+}
+```
+
+## Gerador de Tabela Simples
+
+O site Tables Generator pode ser utilizado para auxiliar a criação de tabelas, uma vez que possui um ambiente que demonstra a tabela em sua versão final, não somente o código do LaTeX. Entretanto, esse site não propicia algumas especificações exigidas pela norma, como as linhas no cabeçalho e não gera um código específico para tabelas longas. Mas pode ser utilizado para gerar o corpo da tabela.
+
+[TablesGenerator](https://www.tablesgenerator.com/)
+
+## Mais informações
+
+Para mais exemplos e informações sobre tabelas, acesse os links a seguir:
+
+[Sharelatex](https://pt.sharelatex.com/learn/Tables)
+
+[Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Tables)
+
+[LaTeX-Tutorial](https://www.latex-tutorial.com/tutorials/tables/)
