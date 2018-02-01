@@ -2,7 +2,7 @@ Nessa página serão descritas as principais características ou propriedades do
 
 ## Especificações do Documento 
 
-A seguir, serão apresentadas as principais opções do bloco de configuração do documento.
+A seguir, serão apresentadas as principais opções do bloco de configuração do documento. Essas configurações são opcionais e caso não sejam alteradas, o documento ainda será gerado corretamente.
 
 ```
 \documentclass[
@@ -30,4 +30,25 @@ A seguir, serão apresentadas as principais opções do bloco de configuração 
 * `twoside` - A propriedade `twoside` indica que o documento gerado será para impressão frente e verso. Caso queira gerar um documento para impressão de apenas um lado, troque esse valor por `oneside`
 
 * `chapter=TITLE`, `section=TITLE`, `subsection=TITLE` e `subsubsection=TITLE` - Essas propriedades quando não comentadas (sem o sinal de `%` no início), transformam os títulos de capítulos ou seções (dependendo do que você descomentar) em texto de caixa alta.
+
+## Arquivos dos capítulos ou conteúdo do texto
+
+```
+% ----------------------------------------------------------
+% ELEMENTOS TEXTUAIS
+% ----------------------------------------------------------
+\textual
+
+\include{capitulos/capitulo01}
+\include{capitulos/capitulo02}
+\include{capitulos/capitulo03}
+
+```
+Nesse bloco foram informados os arquivos que contêm o corpo do texto, na ordem em que eles precisam ser exibidos. Nesse exemplo, os capítulos foram separados em arquivos separados, mas isso não é obrigatório.
+
+Para esse template, foi criada uma pasta `capitulos` na qual esses arquivos podem ser armazenados, mas essa estrutura também não é rígida e pode ser alterada de acordo com a preferência da pessoa que utilizar o template.
+
+Neste bloco, as únicas informações que necessitam alteração são os arquivos do conteúdo do texto, o marcador `\textual` não deve ser modificado.
+
+Os outros arquivos externos, como de Ficha Catalográfica, Folha de Aprovação, Agradecimentos, Epígrafe, Resumos, Lista de Figuras, Lista de Tabelas, Lista de Siglas, Apêndices e Anexos são configurados pelo arquivo `dados_trabalho.sty`, que é tratado com detalhes na página [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Fun%C3%A7%C3%B5es-do-Arquivo-de-Configura%C3%A7%C3%A3o).
 
