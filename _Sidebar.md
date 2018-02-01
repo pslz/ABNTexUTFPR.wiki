@@ -24,6 +24,8 @@
 
    + [Tabelas](https://github.com/pslz/ABNTexUTFPR/wiki/Tabelas)
 
+   + [Diversos](https://github.com/pslz/ABNTexUTFPR/wiki/Diversos)
+
 
 5. [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
 
