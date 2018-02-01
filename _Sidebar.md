@@ -12,6 +12,10 @@
 
    + [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 
+   + [Configuração do Arquivo Base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Configura%C3%A7%C3%A3o-do-Arquivo-Base.tex)
+
+   + [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Fun%C3%A7%C3%B5es-do-Arquivo-de-Configura%C3%A7%C3%A3o)
+
    + [Estrutura das Pastas](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
 
 4. [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)
