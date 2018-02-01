@@ -1,16 +1,16 @@
-# Negrito
+## Negrito
 
 `\textbf{Texto em negrito}` - **Texto em negrito**
 
-# Itálico
+## Itálico
 
 `\textit{Texto em itálico}` - _Texto em itálico_
 
-# Sublinado
+## Sublinado
 
 `\underline{Texto sublinhado}` - <u>Texto sublinhado</u>
 
-# Outros estilos
+## Outros estilos
 
 Há outros estilos que podem ser encontrados no link abaixo.
 
