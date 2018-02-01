@@ -11,7 +11,7 @@
 \end{figure}
 ```
 
-**Descrição detalhada:**
+**Descrição detalhada dos comandos:**
 
 *  `\begin{figure}[Características, normalmente de Posicionamento]` - As características de posicionamento , estão relacionadas à posição da imagem em relação ao texto ou da página. No exemplo a seguir é utilizado o marcador `H`, que indica que a imagem será posicionada exatamente naquele lugar do texto, independente se há posição melhor. Há ainda propriedades que posicionam a imagem o mais próximo possível do texto, na borda inferior, no topo, entre outras. 
 
@@ -26,7 +26,7 @@ O nome do arquivo da imagem indica o nome do arquivo na pasta original. No exemp
 
 * `\centering` - O comando `\centering` é utilizado para manter texto e imagens centralizados na página.
 
-## Exemplo Figura Única
+## Exemplo - Figura Única
 ```
 \begin{figure}[H]
 	\centering
@@ -43,7 +43,7 @@ O código acima resulta na seguinte representação no PDF:
 ![Utilização do comando Figure do LaTeX, com uma única imagem](https://i.imgur.com/rIuLf1j.png)
 
 
-## Exemplo Figuras Lado a Lado
+## Exemplo - Figuras Lado a Lado
 ```
 \begin{figure}[H]
 	\centering
