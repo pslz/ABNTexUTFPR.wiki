@@ -31,7 +31,7 @@ E o arquivo `referencias.bib`
 
 Com exceção do arquivo `base.tex`, todos os outros aquivos `.tex` incluem informações específicas da pesquisa e do trabalho de cada pessoa. Os arquivos `.tex` são aqueles que armazenam o texto ou o conteúdo da pesquisa. Desse modo, o arquivo `resumo.tex` contém o conteúdo do resumo da pesquisa da pessoa, o arquivo `capitulo01.tex` o conteúdo do Capítulo 1, e assim por diante.
 
-O arquivo `base.tex` é aquele que centraliza todas as informações sobre a pesquisa e realiza a chamada dos outros arquivos do projeto. Devido a sua importância, suas particularidades serão descritas em detalhes. Ver [O arquivo base.tex]()
+O arquivo `base.tex` é aquele que centraliza todas as informações sobre a pesquisa e realiza a chamada dos outros arquivos do projeto. Devido a sua importância, suas particularidades serão descritas em detalhes. Ver [O arquivo base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos#o-arquivo-basetex)
 
 **Arquivos .sty**
 
@@ -39,7 +39,7 @@ Arquivos `.sty` geralmente são arquivos de estilo, como é o caso do arquivo `u
 
 Os arquivos `info_code.sty` e `variaveis.sty`, são utilizados nesse template para auxiliar a manipulação de variáveis com dados sobre o projeto.
 
-O arquivo `dados_trabalho.sty` foi criado, especificamente para esse template, para auxiliar a pessoa que utilizar esses arquivos, a informar dados básicos sobre o projeto, como autoria, título, universidade, entre outros. Dos arquivos `.sty`, esse é o único que precisa ser alterado pela pessoa que utilizar o template. Os demais são utilizados para funcionamento interno do template. Ver [Funções do Arquivo de Configuração]()
+O arquivo `dados_trabalho.sty` foi criado, especificamente para esse template, para auxiliar a pessoa que utilizar esses arquivos, a informar dados básicos sobre o projeto, como autoria, título, universidade, entre outros. Dos arquivos `.sty`, esse é o único que precisa ser alterado pela pessoa que utilizar o template. Os demais são utilizados para funcionamento interno do template. Ver [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos#fun%C3%A7%C3%B5es-do-arquivo-de-configura%C3%A7%C3%A3o)
 
 **Arquivo referencias.bib**
 
