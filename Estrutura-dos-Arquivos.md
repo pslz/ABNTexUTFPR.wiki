@@ -46,3 +46,8 @@ O arquivo `dados_trabalho.sty` foi criado, especificamente para esse template, p
 Esse é o arquivo que armazena todas as referências que podem ser utilizadas pela pesquisa. Suas informações são preenchidas de acordo com o que foi descrito na página [Referências](https://github.com/pslz/ABNTexUTFPR/wiki/Refer%C3%AAncias).
 
 **É importante ressaltar que essa estrutura não é rigorosa nem definitiva, mas sim uma sugestão de estrutura de arquivos e pastas para um projeto de TCC, Dissertação ou Tese. A pessoa que for utilizar o template, pode realizar alterações da maneira que desejar.**
+
+
+## Partes Geradas Automaticamente
+
+É possível perceber que na lista de arquivos do template não existem arquivos para Lista de Figuras e Lista de Tabelas. Isso ocorre pois essas listas são geradas automaticamente pelo template original. De modo que apenas a existência desses elementos e a indicação disso no arquivo de configuração, já possibilita que tais listas sejam geradas.
