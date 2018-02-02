@@ -66,7 +66,7 @@ Conforme no exemplo, esse template foi criado para ter como resumo de língua es
 
 * `\def\LinkAzul{S}` - Essa variável requer valores `S` para SIM ou `N` para NÃO. Ela especifica se a cor dos links será azul ou não.
 
-### Presença de seções no projeto
+### Presença de seções ou partes no projeto
 
 As variáveis a seguir requerem valores `S` para SIM ou `N` para NÃO. 
 
