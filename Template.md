@@ -8,6 +8,8 @@ O objetivo é auxiliar estudantes ou demais interessados em utilizar o LaTeX em 
 
 Com isso, são apresentadas, nas páginas correspondentes, informações sobre a estrutura dos arquivos e das pastas do template.
 
+### Páginas e Links Sobre as Particularidades do Template:
+
 - [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 
 - [Configuração do Arquivo Base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Configura%C3%A7%C3%A3o-do-Arquivo-Base.tex)
