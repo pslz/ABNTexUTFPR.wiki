@@ -22,6 +22,69 @@ Essas alterações são todas realizadas no arquivo `dados_trabalho.sty`.
 
 * `\def\RotuloOrientacao{Orientador:}` - Rótulo da pessoa que orienta o projeto. No exemplo é utilizado o termo "Orientador:", mas também pode receber valores como "Orientadora:".
 
-* `\def\Orientacao{Prof. Jos\'e}` - Nome completo da pessoa que orienta. A inclusão de títulos como "Prof Dr." ou "Profa Dra." deve ser verificada com a pessoa que orienta.
+* `\def\Orientacao{Prof. Jos\'e}` - Nome completo da pessoa que orienta. A inclusão de títulos como "Prof. Dr." ou "Profa. Dra." deve ser verificada com a pessoa que orienta.
 
 * `\def\TipoTrabalho{Dissertação}` - Tipo de trabalho gerado. TCC, Dissertação, Tese ou outro especificado.
+
+
+### Preâmbulo
+
+```
+\preambulo{
+Dissertação apresentada ao Programa de Pós-Graduação em Tecnologia e Sociedade da Universidade Tecnológica Federal do Paraná como requisito parcial para obtenção do grau de Mestre em Tecnologia e Sociedade.
+\newline
+Área de concentração: Mediações e Cultura.
+}
+```
+
+No preâmbulo deve ser informado o texto do tipo de trabalho apresentado; para qual programa; de qual universidade; e como requisito de quê.
+
+Após o comando `\newline` deve ser informada a área de concentração do projeto, caso exista.
+
+
+### Palavras-chave
+	
+* `\def\PalavrasChave{Palavras. Separadas. Por. Ponto.}` - Inclusão das palavras-chave do projeto, separadas por ponto ( . ). Essa informação será utilizada na página de resumo em português e nas propriedades do documento.
+
+
+### Dados do Projeto em Inglês
+
+Conforme no exemplo, esse template foi criado para ter como resumo de língua estrangeira, o resumo e demais dados na língua inglesa. Mas a pessoa que utilizar o template, pode utilizar outro idioma no resumo e fazer as devidas correções no projeto.
+
+* `\def\TituloEN{My dissertation title}` - Título na língua inglesa.
+
+* `\def\TipoTrabalhoEN{Dissertation (Master's Degree in Technology and Society)}` - Informações sobre o tipo de trabalho
+
+* `\def\UniversidadeEN{Federal University of Technology - Paraná}` - Nome da universidade
+
+* `\def\ProgramaEN{Graduate Program in Technology and Society}` - Nome do programa
+
+* `\def\PalavrasChaveEN{Keywords.Separated.With.Dot}` - Palavras-chave em inglês
+
+
+### Cor dos links do PDF
+
+* `\def\LinkAzul{S}` - Essa variável requer valores `S` para SIM ou `N` para NÃO. Ela especifica se a cor dos links será azul ou não.
+
+### Presença de seções no projeto
+
+As variáveis a seguir requerem valores `S` para SIM ou `N` para NÃO. 
+
+* `\def\ExisteFichaCatalografica{N}` - Indica se existe o arquivo `ficha_catalografica.pdf` na pasta `imagens`
+
+* `\def\ExisteFolhaAprovacao{N}` - Indica se existe o arquivo `folha_aprovacao.pdf` na pasta `imagens`
+
+* `\def\ExisteFigura{S}` - Indica se existem figuras no projeto. Essa variável precisa do valor `S` para que a lista de figuras seja gerada
+
+* `\def\ExisteTabela{S}` - Indica se existem tabelas no projeto. Essa variável precisa do valor `S` para que a lista de tabelas seja gerada
+
+* `\def\ExisteSigla{S}` - Indica se existem siglas no projeto. Ao utilizar o valor `S` nessa variável, serão utilizadas as siglas cadastradas no arquivo `siglas.tex`
+
+* `\def\ExisteEpigrafe{S}` - Indica se existe epígrafe no projeto. Ao utilizar o valor `S` nessa variável, será exibida o texto inserido no arquivo `epigrafe.tex`
+
+* `\def\ExisteAgradecimentos{S}` - Indica se existe agradecimentos no projeto. Ao utilizar o valor `S` nessa variável, será exibida o texto inserido no arquivo `agradecimentos.tex`
+
+\def\ExisteApendice{S} - Indica se existe apêndices no projeto. Ao utilizar o valor `S` nessa variável, será exibida o texto inserido no arquivo `apendice.tex`
+
+\def\ExisteAnexo{S} - Indica se existe anexos no projeto. Ao utilizar o valor `S` nessa variável, será exibida o texto inserido no arquivo `anexo.tex`
+
