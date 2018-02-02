@@ -7,3 +7,11 @@ Vale ressaltar que este template não foi criado por funcionários da UTFPR, nem
 O objetivo é auxiliar estudantes ou demais interessados em utilizar o LaTeX em seus trabalhos por meio de um template que gera documentos que seguem as regras da biblioteca da UTFPR.
 
 Com isso, são apresentadas, nas páginas correspondentes, informações sobre a estrutura dos arquivos e das pastas do template.
+
+- [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
+
+- [Configuração do Arquivo Base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Configura%C3%A7%C3%A3o-do-Arquivo-Base.tex)
+
+- [Funções do Arquivo de Configuração](https://github.com/pslz/ABNTexUTFPR/wiki/Fun%C3%A7%C3%B5es-do-Arquivo-de-Configura%C3%A7%C3%A3o)
+
+- [Estrutura das Pastas](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-das-Pastas)
