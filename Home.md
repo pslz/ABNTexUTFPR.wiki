@@ -16,6 +16,8 @@ As informações dessa Wiki podem ser atualizadas com frequência ou demorarem b
 
 **Caso você tenha seu próprio projeto LaTeX e deseje apenas utilizar a estilização apresentada nesse repositório, basta incluir o arquivo `uft_macros.sty` no arquivo base do seu projeto e na pasta raiz.**
 
+Vale lembrar que esse template não necessariamente atende a todos os casos e particularidades de projetos, sejam TCCs, Dissertações, Teses ou outros.
+
 É importante ressaltar que o conteúdo desse repositório é gratuito, mas as pessoas envolvidas em sua organização, não assumem ou assumirão qualquer responsabilidade pelo uso do conteúdo aqui disponibilizado.
 
 De todo modo, espero que os dados desse repositório possa lhe ajudar em seus trabalhos com LaTeX.
