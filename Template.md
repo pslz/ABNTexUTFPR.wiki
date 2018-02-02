@@ -10,6 +10,8 @@ Com isso, são apresentadas, nas páginas correspondentes, informações sobre a
 
 ### Páginas e Links Sobre as Particularidades do Template
 
+- [Como Usar](https://github.com/pslz/ABNTexUTFPR/wiki/Como-Usar)
+
 - [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 
 - [Configuração do Arquivo Base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Configura%C3%A7%C3%A3o-do-Arquivo-Base.tex)
