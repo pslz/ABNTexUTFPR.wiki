@@ -6,7 +6,7 @@ Essa Wiki é organizada para que as pessoas que desejam utilizar o template ABNT
 
 - Instalação do LaTeX; [Ver [Sites](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)]
 
-- Estrutura básica de projetos LaTeX; [Ver [Estrutura de Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-de-Projetos-LaTeX)]
+- Estrutura básica de projetos LaTeX; [Ver [Projetos LaTeX](https://github.com/pslz/ABNTexUTFPR/wiki/Projetos-LaTeX)]
 
 - Comandos recorrentes em documentos LaTeX; [Ver [Comandos Comuns](https://github.com/pslz/ABNTexUTFPR/wiki/Comandos-Comuns)]
 
