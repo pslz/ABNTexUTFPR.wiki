@@ -10,6 +10,8 @@
 
 3. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
+   + [Como usar](https://github.com/pslz/ABNTexUTFPR/wiki/Como-usar)
+
    + [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 
    + [Configuração do Arquivo Base.tex](https://github.com/pslz/ABNTexUTFPR/wiki/Configura%C3%A7%C3%A3o-do-Arquivo-Base.tex)
