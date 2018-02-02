@@ -7,3 +7,5 @@ Em seguida clique no botão **Clone or Download** e selecione a opção **Downlo
 ![Download do Template](https://i.imgur.com/ic1PUYC.png)
 
 Após essas etapas, você pode selecionar o local no seu computador em que o template será salvo e a partir disso pode começar a usar
+
+**É importante ressaltar que o arquivo principal para compilar o projeto, é o arquivo `base.tex`**
