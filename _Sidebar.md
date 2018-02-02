@@ -10,7 +10,7 @@
 
 3. [Template](https://github.com/pslz/ABNTexUTFPR/wiki/Template)
 
-   + [Como usar](https://github.com/pslz/ABNTexUTFPR/wiki/Como-usar)
+   + [Como Usar](https://github.com/pslz/ABNTexUTFPR/wiki/Como-Usar)
 
    + [Estrutura dos Arquivos](https://github.com/pslz/ABNTexUTFPR/wiki/Estrutura-dos-Arquivos)
 
