@@ -41,6 +41,8 @@ Os elementos desse arquivo possuem diversas propriedades e auxiliam a indicar o 
 
 Outras propriedades de cada tipo de obra podem ser identificadas nos exemplos abaixo ou nos links no final dessa página.
 
+Outro ponto que pode ser destacado é que não é obrigatório preencher todas as informações dos possíveis marcadores, como os exemplos abaixo mostram. O importante é preencher o máximo de informações para que as pessoas possam encontrar essas referências.
+
 ## Importante
 
 É importante destacar que a acentuação de termos no documento `.bib` deve ser feita utilizando códigos específicos para cada tipo de acento. Isso é necessário para que as referências sejam exibidas com a capitalização correta ao longo do texto.
