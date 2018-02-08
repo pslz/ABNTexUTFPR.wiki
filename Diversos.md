@@ -8,7 +8,9 @@ Para fazer um comentário em um arquivo .tex é utilizado o símbolo de `%` ante
 
 O código acima, colado em qualquer parte de um documento .tex, não será exibido no PDF gerado.
 
-E uma vez que o sinal de porcentagem (`%`) é utilizado para fazer comentários em um arquivo `.tex`, caso você precise que o sinal % apareça no seu texto, você usa `\%`. Essa `\` indica que é o que vem a seguir um caractere ou termo especial no texto, e que portanto deve ser "impresso" da maneira que você está digitando. Isso vale para caracteres como `$`, `#`, `&`, entre outros.
+E uma vez que o sinal de porcentagem (`%`) é utilizado para fazer comentários em um arquivo `.tex`, caso você precise que o sinal % apareça no seu texto, você usa `\%`. 
+
+Essa `\` indica que é o que vem a seguir um caractere ou termo especial no texto, e que portanto deve ser "impresso" da maneira que você está digitando. Isso vale para caracteres como `$`, `#`, `&`, entre outros.
 
 Para mais exemplos de caracteres especiais acesse [Wikibooks - Caracteres Especiais](https://en.wikibooks.org/wiki/LaTeX/Special_Characters)
 
