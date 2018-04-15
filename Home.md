@@ -1,4 +1,6 @@
-Boas-vindas ao Wiki do ABNTexUTFPR!
+# Boas-vindas ao Wiki do ABNTexUTFPR!
+
+## Este template foi pensado principalmente para estudantes da UTFPR que desejam utilizar o LaTeX em seus projetos
 
 Essa Wiki é organizada para que as pessoas que desejam utilizar o template ABNTexUTFPR tenham acesso à informações básicas sobre:
 
