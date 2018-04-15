@@ -72,7 +72,7 @@ Esse pontos foram retirados do site [Academia StackExchange](https://academia.st
 
 ***
 
-**Referências**
+## Referências
 
 UFRJ, 2004. Apostila de LaTeX. Disponível em: <http://each.uspnet.usp.br/sarajane/wp-content/uploads/2016/10/manual-latex-1.pdf>
 
