@@ -5,7 +5,7 @@ _Os comandos apresentados nessa página também estão presentes no template com
 **É importante lembrar também que os comandos apresentados nessa Wiki funcionam no template ABNTexUTFPR pois ele já possui as bibliotecas necessárias. Caso algum comando não funcione no seu projeto, verifique se não falta alguma biblioteca.**
 
 
-### Páginas e Links dos Principais Comandos LaTeX
+## Páginas e Links dos Principais Comandos LaTeX
 
 * [Referências](https://github.com/pslz/ABNTexUTFPR/wiki/Refer%C3%AAncias)
 
@@ -26,7 +26,7 @@ _Os comandos apresentados nessa página também estão presentes no template com
 * [Diversos](https://github.com/pslz/ABNTexUTFPR/wiki/Diversos)
 
 
-### Mais exemplos
+## Mais exemplos
 
 [Lista de Comandos LaTeX do site da UFRJ](http://www.fisica.ufjf.br/vwfme/comandoslatex.html)
 
