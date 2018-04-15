@@ -8,7 +8,7 @@ O objetivo é auxiliar estudantes ou demais interessados em utilizar o LaTeX em 
 
 Com isso, são apresentadas, nas páginas correspondentes, informações sobre a estrutura dos arquivos e das pastas do template.
 
-### Páginas e Links Sobre as Particularidades do Template
+## Páginas e Links Sobre as Particularidades do Template
 
 - [Como Usar](https://github.com/pslz/ABNTexUTFPR/wiki/Como-Usar)
 
