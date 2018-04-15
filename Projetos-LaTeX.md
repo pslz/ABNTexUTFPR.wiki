@@ -35,7 +35,7 @@ A seguir um exemplo de estrutura
 \end{document}
 ```
 
-### As bibliotecas ou Pacotes
+## As bibliotecas ou Pacotes
 
 As bibliotecas são utilizadas quando você quer fazer algo que o LaTeX básico não consegue. Como incluir gráficos, texto colorido, imagens, entre outras coisas. Para fazer isso você pode incluir uma biblioteca ou pacote. "Alguns pacotes vêm com a distribuição base LaTeX. Outros são fornecidos separadamente. As distribuições modernas de TeX vêm com uma grande quantidade de pacotes pré-instalados." (Wikibooks, 2018) 
 
