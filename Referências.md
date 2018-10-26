@@ -25,7 +25,9 @@ Os elementos desse arquivo possuem diversas propriedades e auxiliam a indicar o 
     * tech report 	- Relatório Técnico
     * unpublished  	- Obra não publicada
 
-* `IDENTIFICADOR_ÚNICO` - Esse identificador não pode ser repetido ao longo do arquivo `.bib` e ele é utilizado no arquivo `.tex` para referenciar a obra por meio de comandos como o `\cite{IDENTIFICADOR_ÚNICO}`. Dica: para facilitar o uso e identificação das obras, você pode montar um identificador com as seguintes informações Nomes das pessoas que escreveram e Ano da obra. Desse modo, seriam exemplos de identificadores `Cupani2016`, `LakatosMarconi2003` e `Gil2010`. Mas monte esses identificadores de modo que fique mais confortável pra você˜! ;-) 
+* `IDENTIFICADOR_ÚNICO` - Esse identificador não pode ser repetido ao longo do arquivo `.bib` e ele é utilizado no arquivo `.tex` para referenciar a obra por meio de comandos como o `\cite{IDENTIFICADOR_ÚNICO}`. 
+
+Dica: para facilitar o uso e identificação das obras, você pode montar um identificador com as seguintes informações Nomes das pessoas que escreveram e Ano da obra. Desse modo, seriam exemplos de identificadores `Cupani2016`, `LakatosMarconi2003` e `Gil2010`. Mas monte esses identificadores de modo que fique mais confortável pra você! ;-) 
 
 * `author` - O marcador de autoria recebe os valores dentro das chaves `{ }`. Para atender as normas da ABNT o cadastro de autoria é realizado informando o sobrenome, vírgula, e o nome. 
 
@@ -196,3 +198,15 @@ Exemplos de acentuação estão presentes a seguir, mas abaixo segue o código b
 [Explicação Geral - Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management)
 
 [Explicação Geral - Sharelatex](https://pt.sharelatex.com/learn/Bibliography_management_with_bibtex)
+
+## Ferramentas para gerenciar referências
+
+[Bibfilex](https://sites.google.com/site/bibfilex/)
+
+[Zotero](https://www.zotero.org/)
+
+[Mendeley](https://www.mendeley.com/)
+
+[JabRef](http://www.jabref.org/)
+
+[Informações sobre uso dessas ferramentas](https://libguides.mit.edu/c.php?g=695148&p=4928673)
