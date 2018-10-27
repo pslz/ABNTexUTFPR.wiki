@@ -41,5 +41,5 @@
    + [Diversos](https://github.com/pslz/ABNTexUTFPR/wiki/Diversos)
 
 
-5. [Sites e Instalação](https://github.com/pslz/ABNTexUTFPR/wiki/Sites)
+5. [Sites e Instalação](https://github.com/pslz/ABNTexUTFPR/wiki/Sites-e-Instalação)
 
