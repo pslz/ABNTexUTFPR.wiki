@@ -18,7 +18,7 @@ Há outros estilos que podem ser encontrados no link abaixo.
 
 ## Mudar cor
 
-Para mudar a cor usamos o comando `\textcolor{<cor>}{<texto>}'
+Para mudar a cor usamos o comando `\textcolor{<cor>}{<texto>}`
 
 Nesse comando informamos o nome da cor na primeira chave. Por exemplo, se queremos escrever um texto em vermelho:
 
