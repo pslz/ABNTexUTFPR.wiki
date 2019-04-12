@@ -199,7 +199,7 @@ Exemplos de acentuação estão presentes a seguir, mas abaixo segue o código b
 
 [Explicação Geral - Sharelatex](https://pt.sharelatex.com/learn/Bibliography_management_with_bibtex)
 
-[Infomrações Gerais - Universidae de Melbourne](http://unimelb.libguides.com/referencemanaginginlatex/introduction)
+[Informações Gerais - Universidae de Melbourne](http://unimelb.libguides.com/referencemanaginginlatex/introduction)
 
 ## Ferramentas para gerenciar referências
 
