@@ -52,22 +52,22 @@ Outro ponto que pode ser destacado é que não é obrigatório preencher todas a
 Exemplos de acentuação estão presentes a seguir, mas abaixo segue o código básico de cada tipo de acento
 
 ```
-\’a - á
-\'a - à
-\~a - ã
+\'a - á
+\`a - à
+{\~a} - ã
 \^a - â
 \'e - é
 \^e - ê
-\’{\i} - í
-\’I - Í
-\’o - ó
-\~o - õ
+\'i - í
+\'o - ó
+{\~o} - õ
 \^o - ô
-\’u - ú
+\'u - ú
 \"u - ü
-\c{c} - ç
-\c{C} - Ç 
+{\c c} - ç
 ```
+
+**O acento agudo é feito com aspas simples.**
 
 ## Exemplos
 
