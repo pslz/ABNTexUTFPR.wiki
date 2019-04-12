@@ -67,7 +67,7 @@ Exemplos de acentuação estão presentes a seguir, mas abaixo segue o código b
 {\c c} - ç
 ```
 
-**O acento agudo é feito com aspas simples.**
+***O acento agudo é feito com aspas simples.**
 
 ## Exemplos
 
