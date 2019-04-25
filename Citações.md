@@ -55,7 +55,7 @@ Para citações indiretas nas quais indicamos a autoria durante a construção d
 ```
 Esse código resulta em texto como "...segundo Silva (2015 apud MATOS, 1980)..."
 
-*É importante destacar que o uso do comando do Apud requer que as **duas referências** estejam cadastradas no seu arquivo de referência. Deste modo, usando o exemplo anterior, no meu aquivo _.bib_ preciso incluir o registro da referência do trabalho de Silva (2015) e o de Matos (1980).
+**É importante destacar que o uso do comando do Apud requer que as **duas referências** estejam cadastradas no seu arquivo de referência. Deste modo, usando o exemplo anterior, no meu aquivo _.bib_ preciso incluir o registro da referência do trabalho de Silva (2015) e o de Matos (1980).**
 
 
 
