@@ -35,3 +35,27 @@ A utilização do código acima, gera o seguinte resultado:
 
 ![Exemplo de utilização do comando de citação longa](https://i.imgur.com/ZzDiIXL.png)
 
+## Citação de citação (Apud)
+
+Para os casos em que você precisa referenciar um texto, que referencia diretamente uma outra pessoa, é preciso usar o recurso do **Apud**.
+
+### Apud em citações indiretas no final da frase
+Para citações indiretas nas quais colocamos a referência somente no final da frase, usamos o seguinte código:
+```
+\apud{referência que você está usando}{referencia citada pela sua referência}
+```
+O código acima resulta em textos como "... podem influenciar nas atividades em grupo (SILVA, 2015 apud MATOS, 1980)."
+
+
+### Apud em citações indiretas com indicação de autoria
+
+Para citações indiretas nas quais indicamos a autoria durante a construção da frase, usamos o seguinte código:
+```
+\apudonline{referência que você está usando}{referencia citada pela sua referência}
+```
+Esse código resulta em texto como "...segundo Silva (2015 apud MATOS, 1980)..."
+
+*É importante destacar que o uso do comando do Apud requer que as **duas referências** estejam cadastradas no seu arquivo de referência. Deste modo, usando o exemplo anterior, no meu aquivo _.bib_ preciso incluir o registro da referência do trabalho de Silva (2015) e o de Matos (1980).
+
+
+
