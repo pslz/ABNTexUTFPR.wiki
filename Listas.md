@@ -99,3 +99,5 @@ Mais exemplos de listas podem ser encontradas nas páginas a seguir:
 * [Listas - Sharelatex](https://pt.sharelatex.com/learn/Lists)
 
 * [Itens - Wikiboooks](https://pt.wikibooks.org/wiki/Latex/Itens)
+
+* [Tipos de Listas - Wikibooks](https://en.wikibooks.org/wiki/LaTeX/List_Structures)
