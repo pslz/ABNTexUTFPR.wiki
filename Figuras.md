@@ -87,3 +87,7 @@ O código acima resulta na seguinte representação no PDF:
 
 * [Sobre Minipage 2](https://aprendolatex.wordpress.com/category/minipage/)
 
+* [Sobre margens](https://en.wikibooks.org/wiki/LaTeX/Page_Layout)
+
+* [Sobre tamanhos](https://en.wikibooks.org/wiki/LaTeX/Lengths)
+
