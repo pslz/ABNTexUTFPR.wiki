@@ -169,3 +169,5 @@ Para mais exemplos e informações sobre tabelas, acesse os links a seguir:
 [Wikibooks](https://en.wikibooks.org/wiki/LaTeX/Tables)
 
 [LaTeX-Tutorial](https://www.latex-tutorial.com/tutorials/tables/)
+
+[Norma do IBGE](https://ww2.ibge.gov.br/confest_e_confege/normas.htm)
