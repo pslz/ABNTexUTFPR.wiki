@@ -47,7 +47,7 @@ Caso você deseje referenciar o elemento pelo **nome** dele, use o comando:
 \nameref{IDENTIFICADOR}
 ```
 
-E caso você deseje referenciar o elemento pelo seu indicador numérico e o número da página em que ele se encontra, você usa o comando:
+E caso você deseje referenciar o elemento pelo seu **indicador numérico e o número da página** em que ele se encontra, você usa o comando:
 ```
 \vref{IDENTIFICADOR}
 ```
