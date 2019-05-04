@@ -8,7 +8,7 @@ Essas alterações são todas realizadas no arquivo `dados_trabalho.sty`.
 
 * `\def\TituloCapa{Titulo da Capa}` - Essa variável armazena o título das capas. É necessário preenchê-la apenas se esse título precisar de alguma formatação ou indentação específica. Caso contrário, basta preencher a variável `\def\TituloCorpo{Titulo do Trabalho}`.
 
-### Universidade, Programa, Autoria, Local, Orientação e Tipo de Trabalho
+### Universidade, Programa, Autoria, Local, Orientação, Co-orientação e Tipo de Trabalho
 
 * `\def\Universidade{Universidade Tecnol\'ogica Federal do Paran\'a}` - Aqui é armazenado o nome da universidade da pessoa que escreve o projeto. Nesse exemplo está sendo utilizado o nome da Universidade Tecnológica Federal do Paraná com as devidas marcações de caracteres especiais do LaTeX.
 
@@ -23,6 +23,12 @@ Essas alterações são todas realizadas no arquivo `dados_trabalho.sty`.
 * `\def\RotuloOrientacao{Orientador:}` - Rótulo da pessoa que orienta o projeto. No exemplo é utilizado o termo "Orientador:", mas também pode receber valores como "Orientadora:".
 
 * `\def\Orientacao{Prof. Jos\'e}` - Nome completo da pessoa que orienta. A inclusão de títulos como "Prof. Dr." ou "Profa. Dra." deve ser verificada com a pessoa que orienta.
+
+* `\temCoorientacao{N}` - Indicação se seu trabalho possui co-orientação. 'S' para sim e 'N' para não.
+
+* `\def\RotuloCoorientacao{Co-orientadora:}` - Rótulo da pessoa que co-orienta o projeto, caso você tenha. No exemplo é utilizado o termo "Co-orientadora:", mas também pode receber valores como "Co-orientador:".
+
+* `\def\Coorientacao{Profa. Maria}` - Nome completo da pessoa que co-orienta o trabalho. A inclusão de títulos como "Prof. Dr." ou "Profa. Dra." deve ser verificada com a pessoa que co-orienta.
 
 * `\def\TipoTrabalho{Dissertação}` - Tipo de trabalho gerado. TCC, Dissertação, Tese ou outro especificado.
 
